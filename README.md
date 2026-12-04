@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.twinsun.top/intro/">
+  <a href="https://engine7.ai/zh-CN/intro/">
     <img src="assets/cover-2026-11-v2.jpg" alt="Engine7 · 栖：你的日常，有了回响。记得你，办成事，长期在。" width="960">
   </a>
 </p>
@@ -14,7 +14,7 @@
 
 Self-hosted AI companion and agent engine with persistent memory, interactive tasks, multi-channel access and model fallback. This repository contains public product documents and user guides, currently in Chinese.
 
-[官网](https://www.twinsun.top/) · [下载安装](https://www.twinsun.top/download/) · [在线产品介绍](https://www.twinsun.top/intro/) · [海外站 engine7.ai](https://engine7.ai/zh-CN/) · [使用反馈](https://github.com/ruiyangruiyi/engine7-docs/issues)
+[官网](https://engine7.ai/zh-CN/) · [下载安装](https://engine7.ai/zh-CN/download/) · [在线产品介绍](https://engine7.ai/zh-CN/intro/) · [国内镜像](https://www.twinsun.top/) · [使用反馈](https://github.com/ruiyangruiyi/engine7-docs/issues)
 
 ## 从这里开始
 
